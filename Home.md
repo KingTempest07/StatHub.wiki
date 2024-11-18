@@ -40,7 +40,7 @@ Global Modifiers (“GlobalModifier”)
 * Readonly struct
 * Used to distribute a modifier across all active stats with matching tags
 * May be marked as persistent, allowing it to attach to newly created stats automatically
-* Global modifiers should not be constructed directly as they have no built-in functionality——use the Hub’s helper function “AddGlobalModifier(…)” instead.
+* Global modifiers should not be constructed directly as they have no built-in functionality—use the Hub’s helper function “AddGlobalModifier(…)” instead.
 
 Tags (“Tag”)
 * Inherits Resource; abstract
