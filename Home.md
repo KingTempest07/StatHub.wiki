@@ -38,3 +38,17 @@ Stat Modifier Instances (“StatModifierInstance”)
 
 Global Modifiers (“GlobalModifier”)
 * Readonly struct
+* Used to distribute a modifier across all active stats with matching tags
+* May be marked as persistent, allowing it to attach to newly created stats automatically
+* Global modifiers should not be constructed directly as they have no built-in functionality——use the Hub’s helper function “AddGlobalModifier(…)” instead.
+
+Tags (“Tag”)
+* Inherits Resource; abstract
+* Used to denote what global modifiers stats and containers can receive
+* Tags have little actual functionality, as they are mainly used to be drag-and-drop replacements for strings. This also applies to some tag types, which are just separated for clarity.
+* Types:
+  * Container (“ContainerTag”)
+    * For use with containers
+    * Global modifiers must first match the container’s tag to attach to its underlying stats.
+  * Stat (“StatTag”)
+    * For use with stats
